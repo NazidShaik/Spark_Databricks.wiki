@@ -6,7 +6,7 @@ The Spark architecture consists of a Driver, Cluster Manager, Executors, Worker 
 
 ## Architecture Overview
 
-![Apache Spark Architecture](images/spark-architecture.png)
+![Apache Spark Architecture]"C:\Users\nazid\Downloads\Databricks_learn_chatgpt_images\spark archietcture.png"
 
 ## Key Components
 
